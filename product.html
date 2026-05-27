@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Details - SUMMIT</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body style="background:#111">
+  <nav class="nav" style="position:static; background:#000;">
+    <a href="/" class="nav-logo">SUMMIT<span>.</span></a>
+    <div class="nav-links" style="display:flex; align-items:center;">
+      <a href="/cart.html" style="position:relative; margin-left:3rem;">
+        <i data-lucide="shopping-bag"></i>
+        <span class="cart-badge" style="position:absolute; top:-5px; right:-10px; background:var(--primary); color:#111; font-size:10px; font-weight:bold; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:4rem; max-width:1200px; margin:0 auto; padding-bottom:4rem;" id="productContainer">
+    <div class="loader"></div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/product.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUMMIT - Adventure Gear</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#" class="nav-logo">SUMMIT<span>.</span></a>
+    <div class="nav-links" style="display:flex; align-items:center;">
+      <a href="#">Gear</a>
+      <a href="#">Apparel</a>
+      <a href="#">Expeditions</a>
+      <a href="#" style="margin-left: 3rem;"><i data-lucide="shopping-bag"></i></a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content" data-aos="fade-up">
+      <span class="hero-tag">Outlive The Ordinary</span>
+      <h1 class="hero-title">Conquer<br>The Wild.</h1>
+      <p class="hero-desc">Premium adventure gear engineered for the harshest conditions. Your journey to the peak starts here.</p>
+      <a href="#gear" class="btn-solid">Equip Now <i data-lucide="arrow-right" style="margin-left:8px; width:20px;"></i></a>
+    </div>
+  </section>
+
+  <section id="gear" style="padding: 6rem 0;">
+    <h2 class="section-title" data-aos="fade-up">Essential <span style="color:var(--primary)">Equipment</span></h2>
+    <div class="grid" id="productGrid">
+      <div style="grid-column: 1/-1"><div class="loader"></div></div>
+    </div>
+  </section>
+
+  <footer style="background: #000; padding: 4rem 2rem; text-align:center;">
+    <h2 class="nav-logo" style="margin-bottom: 1rem;">SUMMIT<span>.</span></h2>
+    <p style="color:var(--text-mut)">Explore beyond limits.</p>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

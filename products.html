@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipment - SUMMIT</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body style="background:#111">
+  <nav class="nav" style="position:static; background:#000;">
+    <a href="/" class="nav-logo">SUMMIT<span>.</span></a>
+    <div class="nav-links" style="display:flex; align-items:center;">
+      <a href="/cart.html" style="position:relative; margin-left:3rem;">
+        <i data-lucide="shopping-bag"></i>
+        <span class="cart-badge" style="position:absolute; top:-5px; right:-10px; background:var(--primary); color:#111; font-size:10px; font-weight:bold; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:4rem; max-width:1400px; margin:0 auto; padding-bottom:4rem;">
+    <h1 class="heading" style="font-size:3.5rem; text-align:center; margin-bottom:1rem;">Armory</h1>
+    <p style="text-align:center; color:var(--text-mut); margin-bottom:3rem;">Select your loadout.</p>
+    
+    <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-bottom:4rem;" id="filterCats">
+      <!-- categories -->
+    </div>
+
+    <div class="grid" id="productGrid">
+      <div style="grid-column:1/-1; display:flex"><div class="loader"></div></div>
+    </div>
+    
+    <div style="text-align:center; margin-top:4rem;">
+      <button id="loadMore" class="btn-solid" style="display:none">Load More Gear</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/products.js"></script>
+</body>
+</html>
